@@ -1,0 +1,4 @@
+interface:
+  display_name: "Etsy Niche Demand Research"
+  short_description: "Find Etsy long-tail niches and competitor gaps"
+  default_prompt: "Use $etsy-niche-demand-research to find Etsy long-tail keywords, select competitors, and score niche product opportunities."
